@@ -1,0 +1,134 @@
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    color: rgb(255, 255, 255);
+    background-color: hsla(0, 0%, 94%, 0.849);
+    line-height: 1.6;
+}
+
+main {
+    max-width: 800px;
+    padding: 24px;
+    margin: 0 auto;
+    border: 8px;
+    background: #a64438;
+    border-radius: 12px;
+}
+.hero-image{
+    display: block;
+    width: 100%;
+    height: auto;
+    border-radius: 12px;
+}
+.button {
+    display: inline-block;
+    background: #e0a938;
+    color: antiquewhite;
+    padding: 10px 20px;
+    text-decoration: none;
+    border-radius: 8px;
+    margin-top: 16px;
+    font-weight: bold;
+}
+
+/* Header and navigation Var */
+
+header {
+    background: linear-gradient(to bottom, #ede0c4, #ede0c4, hsla(0, 0%, 94%, 0.849));
+    color: rgb(0, 0, 0);
+    padding: 24px;
+    text-align: center;
+    font-weight: 900;
+}
+.logo img {
+    width: 300px;
+    height: auto;
+}
+
+.menu-card {
+    padding: 16px;
+    margin-bottom: 16px;
+    border-radius: 8px;
+}
+.menu-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+ 
+    }
+.menu-card {
+   background: #a64438;
+    padding: 16px;
+    border-radius: 12px;
+    min-width: 0;
+    }
+.menu-card img {
+    width: 100%;
+    height: 180px;
+    object-fit: cover;
+    border-radius: 8px;
+    }
+
+/* Contact Page */
+
+button {
+    display: inline-block;
+    padding: 12px 24px;
+    background-color: #e0a938;
+    color: rgb(255, 255, 255);
+    border-radius: 8px;
+    text-decoration: none;
+    font-weight: bold;
+
+}
+
+form {
+    max-width: 500px;
+    margin: 0 auto;
+    padding: 24px;
+    background-color: #a64538;
+    border-radius: 8px;
+}
+
+form label {
+    display: block;
+    margin-bottom: 8px;
+    font-weight: bold;
+}
+
+form input,
+form textarea {
+    display: block;
+    box-sizing: border-box;
+    width: 100%;
+    margin: 20px;
+}
+
+
+footer{
+    background-color: #a64438;
+    color: rgb(255, 255, 255);
+    padding: 24px;
+    text-align: center;
+}
+
+nav a{
+    color: rgb(70, 62, 62);
+    text-decoration: none;
+    margin: 0 12px;
+
+}
+
+@media (max-width: 800px){
+    .menu-grid{
+        grid-template-columns: repeat(2,1fr);
+    }
+}
+
+@media (max-width: 600px){
+    .menu-grid{
+        grid-template-columns: 1fr;
+    }
+}
+
+
